@@ -2,4 +2,4 @@
 
 https://adventofcode.com/
 
-2026 stars: 6/24
+2026 stars: 8* / 24*
