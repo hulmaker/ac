@@ -10,7 +10,7 @@ This collection is by no means complete, I threw away most of the code I wrote, 
 ### [AoC](https://adventofcode.com/)
 
 Overview:
-2026 stars: 8* / 24*
+2026 stars: 10* / 24*
 
 
 They don't want us to share the input files. And encrypted zip is weak, so use this to decrypt if you the password.
